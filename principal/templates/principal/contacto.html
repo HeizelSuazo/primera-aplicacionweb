@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Mi primera aplicación web</title>
+    <link rel="stylesheet" href="{% static 'principal/css/estilos.css' %}">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="{% url 'inicio' %}">Inicio</a>
+        <a href="{% url 'acerca' %}">Acerca de</a>
+        <a href="{% url 'contacto' %}">Contacto</a>
+    </nav>
+
+    <div class="contenedor">
+        <h1>Contacto</h1>
+        <p>¿Tienes preguntas o comentarios sobre esta aplicación? ¡Escríbenos!</p>
+        <ul class="lista-contacto">
+            <li><strong>Nombre:</strong> Heizel Daniela Galdamez Suazo</li>
+            <li><strong>Correo:</strong> heizel.galdamez@ujv.edu.hn</li>
+            <li><strong>Clase:</strong> Desarrollo de Aplicaciones Web</li>
+        </ul>
+    </div>
+</body>S
+</html>
