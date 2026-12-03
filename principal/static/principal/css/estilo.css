@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.contenedor {
+    background-color: white;
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 50px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 { font-size: 42px; }
+p { font-size: 20px; line-height: 1.6; }
